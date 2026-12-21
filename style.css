@@ -1,0 +1,167 @@
+body {
+    background-color: linen;
+    margin: 0;
+    font-family: 'Lato', sans-serif;
+}
+
+nav {
+    text-align: center;
+    padding: 20px;
+    background-color: sienna;
+}
+
+nav a {
+    color: linen;
+    text-decoration: none;
+    font-family: 'Lato', sans-serif;
+    font-size: 18px;
+    margin: 0 20px;
+    letter-spacing: 2px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+h1 {
+    color: saddlebrown;
+    text-align: center;
+    font-size: 48px;
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 4px;
+}
+
+h2 {
+    color: saddlebrown;
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+p {
+    max-width: 600px;
+    margin: 20px auto;
+    text-align: center;
+    font-family: 'Lato', sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    color: dimgray;
+}
+
+ul {
+    max-width: 400px;
+    margin: 20px auto;
+    font-family: 'Lato', sans-serif;
+    font-size: 18px;
+    color: dimgray;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+img {
+    display: block;
+    margin: 30px auto;
+    width: 300px;
+    border-radius: 10px;
+}
+
+.center {
+    text-align: center;
+    margin: 30px auto;
+}
+
+button {
+    background-color: sienna;
+    color: linen;
+    border: none;
+    padding: 14px 32px;
+    font-family: 'Lato', sans-serif;
+    font-size: 18px;
+    letter-spacing: 2px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: saddlebrown;
+}
+
+audio {
+    width: 300px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.card {
+    background-color: white;
+    width: 220px;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    transition: box-shadow 0.3s, transform 0.3s;
+}
+
+.card {
+    background-color: white;
+    width: 220px;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: rotate(3deg);
+}
+
+
+.card h3 {
+    color: saddlebrown;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+.card p {
+    font-size: 16px;
+    margin: 10px 0 0;
+}
+
+footer {
+    background-color: sienna;
+    color: linen;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 60px;
+}
+
+footer p {
+    color: linen;
+    font-size: 15px;
+    margin: 8px auto;
+}
+
+footer a {
+    color: linen;
+}
+
+.footer-links a {
+    margin: 0 15px;
+    text-decoration: none;
+    font-family: 'Lato', sans-serif;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
